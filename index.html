@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shastika Architect &amp; Construction | BOQ Requirement Form</title>
+<meta name="description" content="Submit construction material and finishing preferences for BOQ preparation.">
+<style>
+:root{--navy:#17324f;--gold:#b18a4b;--ink:#263647;--muted:#718096;--line:#dfe5eb;--bg:#f3f5f8;--green:#19734b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:14px/1.45 Inter,Segoe UI,Arial,sans-serif;color:var(--ink)}
+header{background:linear-gradient(120deg,#17324f,#2b506f);color:#fff;padding:27px 18px}.head,main{max-width:1120px;margin:auto}.eyebrow{font-size:11px;letter-spacing:2px;color:#e8c994;font-weight:800}.head h1{font-size:27px;margin:7px 0}.head p{margin:0;color:#d8e2eb}
+main{padding:22px 16px 45px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:21px;margin-bottom:16px;box-shadow:0 2px 8px #172b3d08}
+.sec-head{display:flex;gap:12px;align-items:center;border-bottom:1px solid #edf0f3;padding-bottom:13px;margin-bottom:17px}.num{background:#faf7f1;border:1px solid #e6d7bd;color:#9a7138;border-radius:9px;padding:6px 9px;font-weight:800}.sec-head h2{font-size:18px;color:var(--navy);margin:0}.sub{font-size:12px;color:var(--muted);margin-top:3px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field label,.group-title{display:block;font-size:12px;font-weight:800;letter-spacing:.25px;text-transform:uppercase;color:#405164;margin-bottom:7px}
+input,select,textarea{font:inherit;color:var(--ink);width:100%;border:1px solid #cfd7df;border-radius:8px;padding:10px;background:white}textarea{min-height:90px;resize:vertical}.req{color:#c0392b}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px}.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.group{margin-bottom:18px}.choice-list{display:grid;gap:7px}.choice{display:flex;align-items:center;gap:9px;min-height:43px;padding:9px 11px;border:1px solid #d8dee5;border-radius:9px;cursor:pointer;background:#fff}.choice:hover{background:#f9fbfd;border-color:#9eb1c2}.choice:has(input:checked){border-color:#315f82;background:#f0f6fa}.choice input{width:16px;height:16px;margin:0;accent-color:#244e70;flex:none}.choice span{flex:1}.choice small{color:var(--muted);font-size:10px}
+.inline-options{display:flex;flex-wrap:wrap;gap:7px}.inline-options .choice{min-height:39px;padding:7px 10px}
+.qty{width:67px!important;padding:6px!important;text-align:center}.qtybox{display:flex;align-items:center;gap:6px}.qtybox label{font-size:10px;color:var(--muted)}
+.hint{font-size:11px;color:var(--muted);margin:5px 0 9px}.notice{background:#f7f9fb;border:1px solid #e5ebf0;padding:12px;border-radius:9px;font-size:12px;color:#596b7d}
+.actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:16px}button{border:0;border-radius:9px;padding:12px 18px;font-weight:750;cursor:pointer}.primary{background:var(--navy);color:#fff}.secondary{background:#e9eef3;color:#30465a}button:disabled{opacity:.55;cursor:wait}
+#status{display:none;margin-top:14px;padding:13px;border-radius:9px;background:#eff8f2;border:1px solid #b9dec7;color:#185d3b}
+footer{text-align:center;color:#8492a0;font-size:11px;padding:10px}
+@media(max-width:760px){.fields,.split{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.head h1{font-size:22px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.four{grid-template-columns:1fr}.card{padding:16px}}
+</style>
+</head>
+<body>
+<header><div class="head"><div class="eyebrow">SHASTIKA ARCHITECT &amp; CONSTRUCTION</div><h1>Construction Requirement Form</h1><p>Construction &amp; Engineering · Client details and material preferences for BOQ preparation</p></div></header>
+<main>
+<form id="boqForm">
+<section class="card"><div class="sec-head"><div class="num">00</div><div><h2>Client Information</h2><div class="sub">Basic details for BOQ preparation</div></div></div>
+<div class="fields">
+<div class="field"><label>Client Name <b class="req">*</b></label><input name="clientName" required placeholder="e.g. Rajesh Sharma"></div>
+<div class="field"><label>Contact Number <b class="req">*</b></label><input name="phone" required type="tel" placeholder="98XXXXXXXX"></div>
+<div class="field"><label>Email Address</label><input name="email" type="email" placeholder="name@example.com"></div>
+<div class="field"><label>Date <b class="req">*</b></label><input name="date" type="date" required></div>
+<div class="field"><label>Site Location / Address <b class="req">*</b></label><input name="location" required placeholder="e.g. Bharatpur-10, Chitwan"></div>
+<div class="field"><label>Project Type <b class="req">*</b></label><select name="projectType" required><option value="">Select project type</option><option>Residential House</option><option>Commercial Building</option><option>Other Structure</option></select></div>
+<div class="field"><label>Number of Floors</label><input name="floors" type="number" min="1" placeholder="e.g. 2"></div>
+<div class="field"><label>Approx. Built-up Area (sq. ft.)</label><input name="area" type="number" min="0" placeholder="e.g. 2500"></div>
+</div></section>
+
+<section class="card"><div class="sec-head"><div class="num">01</div><div><h2>Civil Works</h2><div class="sub">Choose preferred brands and requirements. Click a selected option again to deselect.</div></div></div>
+<div class="grid">
+<div class="group"><div class="group-title">Cement <b class="req">*</b> · choose one</div><div class="choice-list" data-radio-group="cement"><label class="choice"><input type="radio" name="cement" value="Sarbottam" required><span>Sarbottam</span></label><label class="choice"><input type="radio" name="cement" value="Hongsi"><span>Hongsi</span></label><label class="choice"><input type="radio" name="cement" value="Arghakhanchi"><span>Arghakhanchi</span></label></div></div>
+<div class="group"><div class="group-title">Dandi / Rebar <b class="req">*</b> · choose one</div><div class="choice-list" data-radio-group="steel"><label class="choice"><input type="radio" name="steel" value="Laxmi" required><span>Laxmi</span></label><label class="choice"><input type="radio" name="steel" value="Jagasakti"><span>Jagasakti</span></label><label class="choice"><input type="radio" name="steel" value="Jagadamba"><span>Jagadamba</span></label></div></div>
+<div class="group"><div class="group-title">Sanitary · multiple</div><div class="choice-list"><label class="choice"><input type="checkbox" name="sanitary" value="Cera"><span>Cera</span></label><label class="choice"><input type="checkbox" name="sanitary" value="Hindware"><span>Hindware</span></label></div></div>
+<div class="group"><div class="group-title">Electric — Wire · choose one</div><div class="choice-list"><label class="choice"><input type="radio" name="wire" value="Fire Proof"><span>Fire Proof</span></label><label class="choice"><input type="radio" name="wire" value="Normal"><span>Normal</span></label></div></div>
+<div class="group"><div class="group-title">Electric — Switch · choose one</div><div class="choice-list"><label class="choice"><input type="radio" name="switch" value="Modular"><span>Modular</span></label><label class="choice"><input type="radio" name="switch" value="Semi-Modular"><span>Semi-Modular</span></label></div></div>
+<div class="group"><div class="group-title">Other Civil Works · multiple</div><div class="choice-list">
+<label class="choice"><input type="checkbox" name="civilOther" value="Sand"><span>Sand</span></label><label class="choice"><input type="checkbox" name="civilOther" value="Aggregate"><span>Aggregate</span></label><label class="choice"><input type="checkbox" name="civilOther" value="Brick / Block Work"><span>Brick / Block Work</span></label><label class="choice"><input type="checkbox" name="civilOther" value="Plastering"><span>Plastering</span></label><label class="choice"><input type="checkbox" name="civilOther" value="Waterproofing"><span>Waterproofing</span></label><label class="choice"><input type="checkbox" name="civilOther" value="Excavation"><span>Excavation</span></label></div></div>
+</div></section>
+
+<section class="card"><div class="sec-head"><div class="num">02</div><div><h2>Finishing — Doors & Windows</h2><div class="sub">Select required types and applicable floors. Multiple selections allowed.</div></div></div>
+<div class="grid">
+<div class="group"><div class="group-title">Door Types · multiple</div><div class="choice-list"><label class="choice"><input type="checkbox" name="doors" value="Main Door"><span>Main Door</span></label><label class="choice"><input type="checkbox" name="doors" value="Flush Door"><span>Flush Door</span></label><label class="choice"><input type="checkbox" name="doors" value="Wooden Door"><span>Wooden Door</span></label><label class="choice"><input type="checkbox" name="doors" value="Bathroom Door"><span>Bathroom Door</span></label></div></div>
+<div class="group"><div class="group-title">Wooden Windows</div><div class="choice-list"><label class="choice"><input type="checkbox" name="windows" value="Wooden Windows"><span>Wooden Windows</span></label></div><div class="hint">Applicable floors · multiple</div><div class="choice-list"><label class="choice"><input type="checkbox" name="woodFloors" value="Ground Floor"><span>Ground Floor</span></label><label class="choice"><input type="checkbox" name="woodFloors" value="First Floor"><span>First Floor</span></label><label class="choice"><input type="checkbox" name="woodFloors" value="Other Floors"><span>Other Floors</span></label></div></div>
+<div class="group"><div class="group-title">uPVC Windows</div><div class="choice-list"><label class="choice"><input type="checkbox" name="windows" value="uPVC Windows"><span>uPVC Windows</span></label></div><div class="hint">Applicable floors · multiple</div><div class="choice-list"><label class="choice"><input type="checkbox" name="upvcFloors" value="Ground Floor"><span>Ground Floor</span></label><label class="choice"><input type="checkbox" name="upvcFloors" value="First Floor"><span>First Floor</span></label><label class="choice"><input type="checkbox" name="upvcFloors" value="Other Floors"><span>Other Floors</span></label></div></div>
+<div class="group"><div class="group-title">Other Window Options</div><div class="choice-list"><label class="choice"><input type="checkbox" name="windows" value="Aluminium Windows"><span>Aluminium Windows</span></label><label class="choice"><input type="checkbox" name="windows" value="Glass Doors"><span>Glass Doors</span></label><label class="choice"><input type="checkbox" name="windows" value="Safety Grills"><span>Safety Grills</span></label><label class="choice"><input type="checkbox" name="windows" value="Mosquito Mesh"><span>Mosquito Mesh</span></label></div></div>
+</div></section>
+
+<section class="card"><div class="sec-head"><div class="num">03</div><div><h2>Furniture Works</h2><div class="sub">Select all items to include in the residential BOQ. Enter quantity where shown.</div></div></div>
+<div class="grid" id="furnitureGrid"></div></section>
+
+<div class="split">
+<section class="card"><div class="sec-head"><div class="num">04</div><div><h2>Railing</h2><div class="sub">Material preference · choose one</div></div></div><div class="inline-options">
+<label class="choice"><input type="radio" name="railing" value="Steel"><span>Steel</span></label><label class="choice"><input type="radio" name="railing" value="Metal"><span>Metal</span></label><label class="choice"><input type="radio" name="railing" value="Tuffon"><span>Tuffon</span></label></div></section>
+<section class="card"><div class="sec-head"><div class="num">05</div><div><h2>Elevation</h2><div class="sub">Exterior facade finish · choose one</div></div></div><div class="inline-options">
+<label class="choice"><input type="radio" name="elevation" value="Tile"><span>Tile</span></label><label class="choice"><input type="radio" name="elevation" value="Stone"><span>Stone</span></label><label class="choice"><input type="radio" name="elevation" value="Normal"><span>Normal</span></label></div></section>
+</div>
+
+<section class="card"><div class="sec-head"><div class="num">06</div><div><h2>Landscaping</h2><div class="sub">Compound wall, parking, and main gate specifications</div></div></div>
+<div class="four">
+<div><div class="group-title">Compound Wall · one</div><div class="choice-list"><label class="choice"><input type="radio" name="compoundWall" value="Brick"><span>Brick</span></label><label class="choice"><input type="radio" name="compoundWall" value="Block"><span>Block</span></label></div></div>
+<div><div class="group-title">Parking Shed · one</div><div class="choice-list"><label class="choice"><input type="radio" name="parkingShed" value="Yes"><span>Yes</span></label><label class="choice"><input type="radio" name="parkingShed" value="No"><span>No</span></label></div></div>
+<div><div class="group-title">Main Gate · one</div><div class="choice-list"><label class="choice"><input type="radio" name="mainGate" value="Normal"><span>Normal</span></label><label class="choice"><input type="radio" name="mainGate" value="Steel"><span>Steel</span></label><label class="choice"><input type="radio" name="mainGate" value="Automatic"><span>Automatic</span></label></div></div>
+<div><div class="group-title">Parking Area Flooring · one</div><div class="choice-list"><label class="choice"><input type="radio" name="parkingFloor" value="Tile"><span>Tile</span></label><label class="choice"><input type="radio" name="parkingFloor" value="Stone"><span>Stone</span></label><label class="choice"><input type="radio" name="parkingFloor" value="Concrete"><span>Concrete</span></label></div></div>
+</div></section>
+
+<section class="card"><div class="sec-head"><div class="num">07</div><div><h2>Interior — False Ceiling</h2><div class="sub">Select areas and preferred ceiling material</div></div></div>
+<div class="split"><div><div class="group-title">Areas · multiple</div><div class="choice-list"><label class="choice"><input type="checkbox" name="ceilingAreas" value="Living Room"><span>Living Room</span></label><label class="choice"><input type="checkbox" name="ceilingAreas" value="Bedroom"><span>Bedroom</span></label><label class="choice"><input type="checkbox" name="ceilingAreas" value="Kitchen"><span>Kitchen</span></label><label class="choice"><input type="checkbox" name="ceilingAreas" value="Dining"><span>Dining</span></label><label class="choice"><input type="checkbox" name="ceilingAreas" value="Corridor"><span>Corridor</span></label></div></div>
+<div><div class="group-title">Material · choose one</div><div class="choice-list"><label class="choice"><input type="radio" name="ceilingMaterial" value="Gypsum Board"><span>Gypsum Board</span></label><label class="choice"><input type="radio" name="ceilingMaterial" value="PVC"><span>PVC</span></label><label class="choice"><input type="radio" name="ceilingMaterial" value="POP"><span>POP</span></label><label class="choice"><input type="radio" name="ceilingMaterial" value="Wooden"><span>Wooden</span></label></div></div></div></section>
+
+<section class="card"><div class="sec-head"><div class="num">08</div><div><h2>Additional Requirements & Notes</h2><div class="sub">Optional instructions, preferences, and finishing details</div></div></div>
+<div class="split"><div><div class="group-title">Flooring / Wall Finishing · multiple</div><div class="choice-list"><label class="choice"><input type="checkbox" name="finishing" value="Vitrified Tiles"><span>Vitrified Tiles</span></label><label class="choice"><input type="checkbox" name="finishing" value="Ceramic Tiles"><span>Ceramic Tiles</span></label><label class="choice"><input type="checkbox" name="finishing" value="Granite"><span>Granite</span></label><label class="choice"><input type="checkbox" name="finishing" value="Interior Paint"><span>Interior Paint</span></label></div></div>
+<div class="field"><label>Specific Notes / Brand Requests</label><textarea name="remarks" placeholder="Special requirements, brand requests, design preferences..."></textarea><label style="margin-top:13px">Upload house plan / drawings (optional)</label><input name="attachments" type="file" multiple accept=".pdf,.jpg,.jpeg,.png"><div class="hint">Attachments are not included in the Google Sheet or WhatsApp message. Ask the client to send files separately via WhatsApp.</div></div></div></section>
+
+<div class="notice">Fields marked <b class="req">*</b> are mandatory. This form records client preferences for BOQ preparation. Final quantities, dimensions and technical specifications should be verified by your team. On submission, the report PDF downloads, the response is sent to your Google Sheet, and WhatsApp opens with a message ready to send.</div>
+<div class="actions"><button type="reset" class="secondary">Clear Form</button><button type="submit" class="primary" id="submitBtn">Submit Requirements & Generate PDF</button></div>
+<div id="status" role="status"></div>
+</form><footer>Construction Requirement Form · BOQ Preparation</footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+<script>
+/* SETUP: Paste your deployed Google Apps Script Web App URL and WhatsApp number here. */
+const CONFIG = {
+  GOOGLE_SCRIPT_URL: "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE",
+  WHATSAPP_NUMBER: "9779800812234" // Shastika Architect & Construction
+};
+
+const furniture = [
+ ["Modular Kitchen",false],["Bar Design",false],["TV Cabinet",false],["Puja Room",false],
+ ["Counter Top Basin",false],["Washing Machine Cabinet",false],["Shoe Rack",false],
+ ['Wooden Skirting (4")',false],["Bed (5' × 6'-6\")",true],["Wardrobe (8' × 8')",true]
+];
+const fg=document.getElementById("furnitureGrid");
+furniture.forEach(([item,qty])=>{
+ const label=document.createElement("label");label.className="choice";
+ const cb=document.createElement("input");cb.type="checkbox";cb.name="furniture";cb.value=item;
+ const span=document.createElement("span");span.textContent=item;label.append(cb,span);
+ if(qty){const wrap=document.createElement("div");wrap.className="qtybox";const ql=document.createElement("label");ql.textContent="Qty";const q=document.createElement("input");q.className="qty";q.type="number";q.min="1";q.value="1";q.name="qty_"+item;q.setAttribute("aria-label",item+" quantity");wrap.append(ql,q);label.append(wrap);}
+ fg.append(label);
+});
+document.querySelector('[name="date"]').value=new Date().toISOString().slice(0,10);
+
+// Allow clicking a selected radio chip again to clear it.
+document.querySelectorAll('input[type="radio"]').forEach(r=>{
+ r.addEventListener("click",function(){if(this.dataset.checked==="yes"){this.checked=false;this.dataset.checked="no";}else{document.querySelectorAll('input[name="'+CSS.escape(this.name)+'"]').forEach(x=>x.dataset.checked="no");this.dataset.checked="yes";}});
+});
+function values(name){return [...document.querySelectorAll('[name="'+CSS.escape(name)+'"]:checked')].map(x=>x.value)}
+function collect(){
+ const d={};
+ const names=[...new Set([...document.querySelectorAll('#boqForm input[name],#boqForm select[name],#boqForm textarea[name]')].map(x=>x.name))];
+ names.forEach(n=>{
+  const els=[...document.querySelectorAll('[name="'+CSS.escape(n)+'"]')], first=els[0];
+  if(first.type==="checkbox")d[n]=els.filter(x=>x.checked).map(x=>x.value);
+  else if(first.type==="radio")d[n]=els.find(x=>x.checked)?.value||"";
+  else if(first.type!=="file")d[n]=first.value||"";
+ });
+ d.furnitureQuantities={};furniture.forEach(([item,hasQty])=>{if(hasQty&&values("furniture").includes(item))d.furnitureQuantities[item]=document.querySelector('[name="'+CSS.escape("qty_"+item)+'"]').value||"1";});
+ return d;
+}
+const labels={
+clientName:"Client Name",phone:"Contact Number",email:"Email Address",date:"Date",location:"Site Location",projectType:"Project Type",floors:"Number of Floors",area:"Built-up Area (sq. ft.)",
+cement:"Cement",steel:"Dandi / Rebar",sanitary:"Sanitary",wire:"Electric — Wire",switch:"Electric — Switch",civilOther:"Other Civil Works",doors:"Door Types",windows:"Window / Door Extras",woodFloors:"Wooden Window Floors",upvcFloors:"uPVC Window Floors",furniture:"Furniture Works",railing:"Railing",elevation:"Elevation",compoundWall:"Compound Wall",parkingShed:"Parking Shed",mainGate:"Main Gate",parkingFloor:"Parking Area Flooring",ceilingAreas:"False Ceiling Areas",ceilingMaterial:"False Ceiling Material",finishing:"Flooring / Wall Finishing",remarks:"Additional Notes"
+};
+function displayValue(v){return Array.isArray(v)?(v.length?v.join(", "):"Not selected"):(v||"Not specified")}
+function reportRows(d){
+ const rows=[];
+ Object.keys(labels).forEach(k=>rows.push([labels[k],displayValue(d[k])]));
+ const q=Object.entries(d.furnitureQuantities||{}).map(([k,v])=>k+": "+v).join("; ");
+ if(q)rows.push(["Furniture Quantities",q]);
+ return rows;
+}
+function makePDF(d){
+ if(!window.jspdf?.jsPDF)throw new Error("PDF library could not load. Check your internet connection and try again.");
+ const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:"mm",format:"a4"});
+ doc.setFillColor(23,50,79);doc.rect(0,0,210,38,"F");
+ doc.setTextColor(255,255,255);doc.setFont("helvetica","bold");doc.setFontSize(17);doc.text("SHASTIKA ARCHITECT & CONSTRUCTION",14,13);doc.setFontSize(12);doc.text("BOQ REQUIREMENT REPORT",14,21);
+ doc.setFont("helvetica","normal");doc.setFontSize(9);doc.text("CONSTRUCTION & ENGINEERING | CLIENT MATERIAL PREFERENCES",14,27);
+ doc.setFontSize(8);doc.text("Prepared from client-submitted information",14,32);
+ doc.setTextColor(38,54,71);doc.setFontSize(10);doc.setFont("helvetica","bold");doc.text("CLIENT / PROJECT DETAILS",14,44);
+ doc.autoTable({startY:48,head:[["Information","Client response"]],body:reportRows(d),theme:"grid",
+ styles:{font:"helvetica",fontSize:8,cellPadding:2.4,textColor:[38,54,71],lineColor:[220,226,232]},
+ headStyles:{fillColor:[23,50,79],textColor:255,fontStyle:"bold"},columnStyles:{0:{cellWidth:55},1:{cellWidth:127}},
+ didDrawPage:()=>{const p=doc.internal.getNumberOfPages();doc.setFontSize(8);doc.setTextColor(120);doc.text("BOQ Requirement Report  |  Page "+p,14,289);}});
+ let y=doc.lastAutoTable.finalY+9;
+ if(y>270){doc.addPage();y=20;}
+ doc.setFontSize(8);doc.setTextColor(90);doc.text("Note: This document records client preferences only. Final quantities, measurements, brands and technical specifications must be verified by the construction company's technical team.",14,y,{maxWidth:180});
+ const safe=(d.clientName||"Client").replace(/[^a-z0-9-_]/gi,"_");
+ doc.save("BOQ-Requirement-"+safe+".pdf");
+}
+function whatsappText(d){
+ let lines=["*NEW CONSTRUCTION REQUIREMENT SUBMISSION*","Client: "+d.clientName,"Phone: "+d.phone,"Site: "+d.location,"Project: "+d.projectType,"","*Selected requirements:*"];
+ reportRows(d).forEach(([k,v])=>{if(v!=="Not selected"&&v!=="Not specified")lines.push(k+": "+v);});
+ lines.push("","A professional BOQ requirement PDF has been downloaded by the client. Please request the PDF on WhatsApp if it is not attached.");
+ return lines.join("\n");
+}
+async function sendToSheet(payload){
+ const url=CONFIG.GOOGLE_SCRIPT_URL;
+ if(!url||url.includes("PASTE_YOUR"))throw new Error("Google Sheets is not connected yet. Add your Apps Script Web App URL in CONFIG.");
+ // Apps Script accepts a text/plain POST. no-cors prevents browser CORS blocking; response cannot be inspected.
+ await fetch(url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+ return true;
+}
+const form=document.getElementById("boqForm"),btn=document.getElementById("submitBtn"),status=document.getElementById("status");
+form.addEventListener("submit",async e=>{
+ e.preventDefault();if(!form.reportValidity())return;
+ const d=collect();
+ if(!d.cement||!d.steel){alert("Please select one Cement brand and one Dandi / Rebar brand.");return;}
+ btn.disabled=true;btn.textContent="Preparing your submission…";status.style.display="block";status.textContent="Generating PDF and sending your details to the company…";
+ let pdfOk=false,sheetOk=false;
+ try{makePDF(d);pdfOk=true;}catch(err){status.textContent="PDF error: "+err.message;}
+ try{await sendToSheet({submittedAt:new Date().toISOString(),...d});sheetOk=true;}catch(err){status.textContent="Google Sheets not connected: "+err.message;}
+ const wa=CONFIG.WHATSAPP_NUMBER.replace(/\D/g,"");
+ if(wa&&!wa.includes("XXXXXXXX")&&wa.length>=10){
+   const link="https://wa.me/"+wa+"?text="+encodeURIComponent(whatsappText(d));
+   window.open(link,"_blank");
+   status.textContent=(sheetOk?"Submission sent to Google Sheets (browser confirmation is limited). ":"Google Sheets submission not confirmed. ")+(pdfOk?"PDF downloaded. ":"PDF could not be generated. ")+"WhatsApp opened with the submission summary. Please attach the downloaded PDF in WhatsApp and press Send.";
+ }else{
+   status.textContent=(sheetOk?"Submission sent to Google Sheets (browser confirmation is limited). ":"Google Sheets submission not confirmed. ")+(pdfOk?"PDF downloaded. ":"PDF could not be generated. ")+"Set your company's WhatsApp number in CONFIG to open WhatsApp with the summary.";
+ }
+ btn.disabled=false;btn.textContent="Submit Requirements & Generate PDF";status.scrollIntoView({behavior:"smooth",block:"center"});
+});
+form.addEventListener("reset",()=>{setTimeout(()=>{document.querySelector('[name="date"]').value=new Date().toISOString().slice(0,10);document.querySelectorAll('input[type="radio"]').forEach(x=>x.dataset.checked="no");status.style.display="none";},0)});
+</script>
+</body></html>
